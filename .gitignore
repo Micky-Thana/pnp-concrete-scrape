@@ -1,0 +1,33 @@
+# Environment variables with API keys
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Data files (keep examples, exclude generated)
+leads_*.csv
+qualified_leads_*.csv
+rejected_leads_*.csv
+partial_*.csv
+verified_leads_*.csv
+verification_log_*.txt
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

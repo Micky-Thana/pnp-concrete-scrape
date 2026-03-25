@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+pandas
+python-dotenv
+fuzzywuzzy
+python-Levenshtein
+lxml
+anthropic
+google-search-results
